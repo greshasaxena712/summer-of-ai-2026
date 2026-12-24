@@ -1,1 +1,3 @@
-# summer-of-ai-2026
+# ML projects
+this repo contains all the ML things done so far
+
